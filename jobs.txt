@@ -1,0 +1,6 @@
+mona backup OK
+ali compile FAILED
+mona cleanup OK
+omar sync OK
+ali export OK
+mona upload FAILED
